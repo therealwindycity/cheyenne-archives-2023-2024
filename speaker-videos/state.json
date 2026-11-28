@@ -459,6 +459,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Outlet_Covered_and_Not_Covered": {
+      "identifier": "cochwy-Outlet_Covered_and_Not_Covered",
+      "date": "2024-10-09",
+      "title": "Outlet Covered and Not Covered",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2024-10-09-Not_Covered",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-10-09-Not_Covered",
+      "index_path": "speaker-videos/2024-10-09_Outlet_Covered_and_Not_Covered/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2024-10-09_Outlet_Covered_and_Not_Covered/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
