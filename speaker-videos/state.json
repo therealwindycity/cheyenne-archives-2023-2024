@@ -433,6 +433,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Dumpster": {
+      "identifier": "cochwy-Dumpster",
+      "date": "2024-10-10",
+      "title": "Dumpster",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2024-10-10-wy-Dumpster",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-10-10-wy-Dumpster",
+      "index_path": "speaker-videos/2024-10-10_Dumpster/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2024-10-10_Dumpster/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
