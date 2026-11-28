@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Outlet_Covered_and_Not_Covered",
+  "title": "Outlet Covered and Not Covered",
+  "date": "2024-10-09",
+  "season": 13,
+  "repo": "therealwindycity/cheyenne-archives-2023-2024",
+  "release_tag": "speaker-videos-2024-10-09-Not_Covered",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-10-09-Not_Covered",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Outlet_Covered_and_Not_Covered",
+  "archive_stream_url": "https://archive.org/download/cochwy-Outlet_Covered_and_Not_Covered/Outlet_Covered_and_Not_Covered.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 3207184,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-10-09-Not_Covered/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
