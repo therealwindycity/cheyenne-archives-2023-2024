@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Street_Addresses",
+  "title": "Street Addresses",
+  "date": "2024-10-03",
+  "season": 13,
+  "repo": "therealwindycity/cheyenne-archives-2023-2024",
+  "release_tag": "speaker-videos-2024-10-03-t_Addresses",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-10-03-t_Addresses",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Street_Addresses",
+  "archive_stream_url": "https://archive.org/download/cochwy-Street_Addresses/Street_Addresses.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 4853296,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-10-03-t_Addresses/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
