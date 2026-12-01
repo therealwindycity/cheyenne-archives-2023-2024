@@ -667,6 +667,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Goal_Setting_Review_Aug_2024": {
+      "identifier": "cochwy-Goal_Setting_Review_Aug_2024",
+      "date": "2024-08-22",
+      "title": "Goal Setting Review Aug 2024",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2024-08-22-ew_Aug_2024",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-08-22-ew_Aug_2024",
+      "index_path": "speaker-videos/2024-08-22_Goal_Setting_Review_Aug_2024/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2024-08-22_Goal_Setting_Review_Aug_2024/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
