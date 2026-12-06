@@ -1,0 +1,27 @@
+{
+  "identifier": "cochwy-Committe_of_the_Whole_06-03-24",
+  "title": "Committe of the Whole 06-03-24",
+  "date": "2024-06-04",
+  "season": 13,
+  "repo": "therealwindycity/cheyenne-archives-2023-2024",
+  "release_tag": "speaker-videos-2024-06-04-le_06-03-24",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-06-04-le_06-03-24",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Committe_of_the_Whole_06-03-24",
+  "archive_stream_url": "https://archive.org/download/cochwy-Committe_of_the_Whole_06-03-24/Committe_of_the_Whole_06-03-24.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 3,
+      "size_bytes": 6127448,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-06-04-le_06-03-24/Speaker_01_Voice_Cluster_02_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_01",
+      "clips_count": 2,
+      "size_bytes": 14890487,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-06-04-le_06-03-24/Speaker_02_Voice_Cluster_01_02_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 5
+}
