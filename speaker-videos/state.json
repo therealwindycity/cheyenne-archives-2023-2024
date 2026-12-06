@@ -979,6 +979,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Committe_of_the_Whole_06-03-24": {
+      "identifier": "cochwy-Committe_of_the_Whole_06-03-24",
+      "date": "2024-06-04",
+      "title": "Committe of the Whole 06-03-24",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2024-06-04-le_06-03-24",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-06-04-le_06-03-24",
+      "index_path": "speaker-videos/2024-06-04_Committe_of_the_Whole_06-03-24/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2024-06-04_Committe_of_the_Whole_06-03-24/episode.json",
+      "speakers": 2,
+      "clips": 5,
+      "status": "published"
     }
   }
 }
