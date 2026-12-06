@@ -1044,6 +1044,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Finance_Committe_05-20-24": {
+      "identifier": "cochwy-Finance_Committe_05-20-24",
+      "date": "2024-05-20",
+      "title": "Finance Committe 05-20-24",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2024-05-20-te_05-20-24",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-05-20-te_05-20-24",
+      "index_path": "speaker-videos/2024-05-20_Finance_Committe_05-20-24/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2024-05-20_Finance_Committe_05-20-24/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
