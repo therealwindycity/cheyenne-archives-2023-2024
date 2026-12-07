@@ -1161,6 +1161,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_FY_2025_Budget_Overview": {
+      "identifier": "cochwy-Work_Session_FY_2025_Budget_Overview",
+      "date": "2024-05-08",
+      "title": "Work Session FY 2025 Budget Overview",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2024-05-08-et_Overview",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-05-08-et_Overview",
+      "index_path": "speaker-videos/2024-05-08_Work_Session_FY_2025_Budget_Overview/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2024-05-08_Work_Session_FY_2025_Budget_Overview/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
