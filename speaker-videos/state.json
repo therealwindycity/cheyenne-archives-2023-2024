@@ -1109,6 +1109,19 @@
       "speakers": 2,
       "clips": 17,
       "status": "published"
+    },
+    "cochwy-Wok_Session_FY_2025_Mayor_Court_Clerk_Treasurer_Youth_Alternatives": {
+      "identifier": "cochwy-Wok_Session_FY_2025_Mayor_Court_Clerk_Treasurer_Youth_Alternatives",
+      "date": "2024-05-13",
+      "title": "Wok Session FY 2025 Mayor, Court, Clerk, Treasurer, & Youth Alternatives",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2024-05-13-lternatives",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-05-13-lternatives",
+      "index_path": "speaker-videos/2024-05-13_Wok_Session_FY_2025_Mayor_Court_Clerk_Treasurer_Y/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2024-05-13_Wok_Session_FY_2025_Mayor_Court_Clerk_Treasurer_Y/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
