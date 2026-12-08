@@ -1,0 +1,322 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 23.1,
+    "end": 28.03,
+    "hms": "00h00m23s-00h00m28s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn01_global001_00h00m23s-00h00m28s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 96.32,
+    "end": 99.84,
+    "hms": "00h01m36s-00h01m40s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn02_global002_00h01m36s-00h01m40s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 1,
+    "start": 107.65,
+    "end": 113.09,
+    "hms": "00h01m48s-00h01m53s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn01_global003_00h01m48s-00h01m53s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 2,
+    "start": 130.3,
+    "end": 138.43,
+    "hms": "00h02m10s-00h02m18s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn02_global004_00h02m10s-00h02m18s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 211.52,
+    "end": 215.55,
+    "hms": "00h03m32s-00h03m36s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn01_global005_00h03m32s-00h03m36s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 6,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 3,
+    "start": 590.72,
+    "end": 593.15,
+    "hms": "00h09m51s-00h09m53s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn03_global006_00h09m51s-00h09m53s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 7,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 675.52,
+    "end": 680.0,
+    "hms": "00h11m16s-00h11m20s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn02_global007_00h11m16s-00h11m20s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 8,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 4,
+    "start": 684.67,
+    "end": 686.21,
+    "hms": "00h11m25s-00h11m26s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn04_global008_00h11m25s-00h11m26s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 9,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 705.34,
+    "end": 707.78,
+    "hms": "00h11m45s-00h11m48s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn03_global009_00h11m45s-00h11m48s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 10,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 4,
+    "start": 1294.08,
+    "end": 1296.83,
+    "hms": "00h21m34s-00h21m37s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn04_global010_00h21m34s-00h21m37s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 11,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 5,
+    "start": 1304.13,
+    "end": 1306.82,
+    "hms": "00h21m44s-00h21m47s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn05_global011_00h21m44s-00h21m47s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 12,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 5,
+    "start": 1471.17,
+    "end": 1472.96,
+    "hms": "00h24m31s-00h24m33s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn05_global012_00h24m31s-00h24m33s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 13,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 6,
+    "start": 1560.7,
+    "end": 1562.24,
+    "hms": "00h26m01s-00h26m02s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn06_global013_00h26m01s-00h26m02s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 14,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 7,
+    "start": 1578.56,
+    "end": 1587.01,
+    "hms": "00h26m19s-00h26m27s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn07_global014_00h26m19s-00h26m27s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 15,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 1,
+    "start": 1600.9,
+    "end": 1603.26,
+    "hms": "00h26m41s-00h26m43s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn01_global015_00h26m41s-00h26m43s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 16,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 8,
+    "start": 1662.02,
+    "end": 1669.31,
+    "hms": "00h27m42s-00h27m49s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn08_global016_00h27m42s-00h27m49s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 17,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 6,
+    "start": 1700.8,
+    "end": 1702.34,
+    "hms": "00h28m21s-00h28m22s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn06_global017_00h28m21s-00h28m22s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 18,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 9,
+    "start": 1727.04,
+    "end": 1732.86,
+    "hms": "00h28m47s-00h28m53s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn09_global018_00h28m47s-00h28m53s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 19,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 3,
+    "start": 1931.84,
+    "end": 1937.86,
+    "hms": "00h32m12s-00h32m18s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn03_global019_00h32m12s-00h32m18s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 20,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 4,
+    "start": 1948.48,
+    "end": 1968.45,
+    "hms": "00h32m28s-00h32m48s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn04_global020_00h32m28s-00h32m48s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 21,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 5,
+    "start": 2603.71,
+    "end": 2607.68,
+    "hms": "00h43m24s-00h43m28s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn05_global021_00h43m24s-00h43m28s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 22,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 6,
+    "start": 2675.71,
+    "end": 2678.53,
+    "hms": "00h44m36s-00h44m39s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn06_global022_00h44m36s-00h44m39s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 23,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 7,
+    "start": 2702.27,
+    "end": 2707.52,
+    "hms": "00h45m02s-00h45m08s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn07_global023_00h45m02s-00h45m08s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 24,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 8,
+    "start": 2748.99,
+    "end": 2750.98,
+    "hms": "00h45m49s-00h45m51s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn08_global024_00h45m49s-00h45m51s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 25,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 2,
+    "start": 2802.88,
+    "end": 2825.98,
+    "hms": "00h46m43s-00h47m06s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn02_global025_00h46m43s-00h47m06s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 26,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 9,
+    "start": 2835.65,
+    "end": 2843.58,
+    "hms": "00h47m16s-00h47m24s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn09_global026_00h47m16s-00h47m24s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 27,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 3,
+    "start": 2845.63,
+    "end": 2881.02,
+    "hms": "00h47m26s-00h48m01s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn03_global027_00h47m26s-00h48m01s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 28,
+    "speaker": "Speaker_04_Voice_Cluster_04",
+    "speaker_turn": 4,
+    "start": 2963.97,
+    "end": 2965.7,
+    "hms": "00h49m24s-00h49m26s",
+    "file_name": "Speaker_04_Voice_Cluster_04_turn04_global028_00h49m24s-00h49m26s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 29,
+    "speaker": "Speaker_01_Voice_Cluster_02",
+    "speaker_turn": 7,
+    "start": 3082.5,
+    "end": 3084.1,
+    "hms": "00h51m22s-00h51m24s",
+    "file_name": "Speaker_01_Voice_Cluster_02_turn07_global029_00h51m22s-00h51m24s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 30,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 10,
+    "start": 3106.62,
+    "end": 3117.63,
+    "hms": "00h51m47s-00h51m58s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn10_global030_00h51m47s-00h51m58s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 31,
+    "speaker": "Speaker_02_Voice_Cluster_03",
+    "speaker_turn": 11,
+    "start": 3166.78,
+    "end": 3197.82,
+    "hms": "00h52m47s-00h53m18s",
+    "file_name": "Speaker_02_Voice_Cluster_03_turn11_global031_00h52m47s-00h53m18s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 32,
+    "speaker": "Speaker_03_Voice_Cluster_01",
+    "speaker_turn": 10,
+    "start": 3202.05,
+    "end": 3303.49,
+    "hms": "00h53m22s-00h55m03s",
+    "file_name": "Speaker_03_Voice_Cluster_01_turn10_global032_00h53m22s-00h55m03s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  }
+]
