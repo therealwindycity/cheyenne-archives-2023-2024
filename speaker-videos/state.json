@@ -1239,6 +1239,19 @@
       "speakers": 4,
       "clips": 32,
       "status": "published"
+    },
+    "cochwy-Finance_Committee_04-01-24": {
+      "identifier": "cochwy-Finance_Committee_04-01-24",
+      "date": "2024-04-02",
+      "title": "Finance Committee 04-01-24",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2024-04-02-ee_04-01-24",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-04-02-ee_04-01-24",
+      "index_path": "speaker-videos/2024-04-02_Finance_Committee_04-01-24/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2024-04-02_Finance_Committee_04-01-24/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
