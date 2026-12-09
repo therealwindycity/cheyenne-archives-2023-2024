@@ -1,0 +1,75 @@
+{
+  "identifier": "cochwy-City_Council_03-11-24",
+  "title": "City Council 03-11-24",
+  "date": "2024-03-11",
+  "season": 13,
+  "repo": "therealwindycity/cheyenne-archives-2023-2024",
+  "release_tag": "speaker-videos-2024-03-11-il_03-11-24",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2024-03-11-il_03-11-24",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_03-11-24",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_03-11-24/City_Council_03-11-24.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_02",
+      "clips_count": 29,
+      "size_bytes": 114524731,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_01_Voice_Cluster_02_29_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_09",
+      "clips_count": 5,
+      "size_bytes": 5676928,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_02_Voice_Cluster_09_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 25,
+      "size_bytes": 122293451,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_03_Voice_Cluster_01_25_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_06",
+      "clips_count": 3,
+      "size_bytes": 3513869,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_04_Voice_Cluster_06_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_03",
+      "clips_count": 15,
+      "size_bytes": 60483683,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_05_Voice_Cluster_03_15_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_05",
+      "clips_count": 10,
+      "size_bytes": 38719345,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_06_Voice_Cluster_05_10_clips.zip"
+    },
+    {
+      "speaker": "Speaker_07_Voice_Cluster_07",
+      "clips_count": 3,
+      "size_bytes": 2234227,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_07_Voice_Cluster_07_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_08_Voice_Cluster_10",
+      "clips_count": 5,
+      "size_bytes": 67271706,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_08_Voice_Cluster_10_05_clips.zip"
+    },
+    {
+      "speaker": "Speaker_09_Voice_Cluster_04",
+      "clips_count": 2,
+      "size_bytes": 2766931,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_09_Voice_Cluster_04_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_10_Voice_Cluster_08",
+      "clips_count": 1,
+      "size_bytes": 540727,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2024-03-11-il_03-11-24/Speaker_10_Voice_Cluster_08_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 98
+}
