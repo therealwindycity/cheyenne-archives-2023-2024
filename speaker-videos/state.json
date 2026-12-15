@@ -1603,6 +1603,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-City_Council_12-11-23": {
+      "identifier": "cochwy-City_Council_12-11-23",
+      "date": "2023-12-12",
+      "title": "City Council 12-11-23",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-12-12-il_12-11-23",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-12-12-il_12-11-23",
+      "index_path": "speaker-videos/2023-12-12_City_Council_12-11-23/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-12-12_City_Council_12-11-23/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
