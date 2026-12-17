@@ -1837,6 +1837,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Public_Services_Committee_09-19-23": {
+      "identifier": "cochwy-Public_Services_Committee_09-19-23",
+      "date": "2023-09-19",
+      "title": "Public Services Committee 09-19-23",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-09-19-ee_09-19-23",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-09-19-ee_09-19-23",
+      "index_path": "speaker-videos/2023-09-19_Public_Services_Committee_09-19-23/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-09-19_Public_Services_Committee_09-19-23/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
