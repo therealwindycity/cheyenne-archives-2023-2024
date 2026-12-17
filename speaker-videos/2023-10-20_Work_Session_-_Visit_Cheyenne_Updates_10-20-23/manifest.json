@@ -1,0 +1,52 @@
+[
+  {
+    "global_idx": 1,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 1,
+    "start": 5.12,
+    "end": 6.72,
+    "hms": "00h00m05s-00h00m07s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn01_global001_00h00m05s-00h00m07s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 2,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 2,
+    "start": 63.94,
+    "end": 174.02,
+    "hms": "00h01m04s-00h02m54s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn02_global002_00h01m04s-00h02m54s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 3,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 1,
+    "start": 175.23,
+    "end": 310.53,
+    "hms": "00h02m55s-00h05m11s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn01_global003_00h02m55s-00h05m11s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014"
+  },
+  {
+    "global_idx": 4,
+    "speaker": "Speaker_01_Voice_Cluster_01",
+    "speaker_turn": 3,
+    "start": 311.81,
+    "end": 337.28,
+    "hms": "00h05m12s-00h05m37s",
+    "file_name": "Speaker_01_Voice_Cluster_01_turn03_global004_00h05m12s-00h05m37s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  },
+  {
+    "global_idx": 5,
+    "speaker": "Speaker_02_Voice_Cluster_02",
+    "speaker_turn": 2,
+    "start": 341.12,
+    "end": 391.93,
+    "hms": "00h05m41s-00h06m32s",
+    "file_name": "Speaker_02_Voice_Cluster_02_turn02_global005_00h05m41s-00h06m32s.mp4",
+    "text_preview": "[Uncaptioned archival audio segment \u2014 acoustically diarized] [Uncaptioned archival audio segment \u2014 acoustically diarized]"
+  }
+]
