@@ -1,0 +1,27 @@
+{
+  "identifier": "cochwy-Work_Session_-_Visit_Cheyenne_Updates_10-20-23",
+  "title": "Work Session - Visit Cheyenne Updates 10-20-23",
+  "date": "2023-10-20",
+  "season": 12,
+  "repo": "therealwindycity/cheyenne-archives-2023-2024",
+  "release_tag": "speaker-videos-2023-10-20-es_10-20-23",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-10-20-es_10-20-23",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Work_Session_-_Visit_Cheyenne_Updates_10-20-23",
+  "archive_stream_url": "https://archive.org/download/cochwy-Work_Session_-_Visit_Cheyenne_Updates_10-20-23/Work_Session_-_Visit_Cheyenne_Updates_10-20-23.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 3,
+      "size_bytes": 12755458,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2023-10-20-es_10-20-23/Speaker_01_Voice_Cluster_01_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_02",
+      "clips_count": 2,
+      "size_bytes": 8797714,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2023-10-20-es_10-20-23/Speaker_02_Voice_Cluster_02_02_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 5
+}
