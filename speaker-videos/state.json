@@ -1811,6 +1811,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Finance_Committee_10-02-23": {
+      "identifier": "cochwy-Finance_Committee_10-02-23",
+      "date": "2023-10-02",
+      "title": "Finance Committee 10-02-23",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-10-02-ee_10-02-23",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-10-02-ee_10-02-23",
+      "index_path": "speaker-videos/2023-10-02_Finance_Committee_10-02-23/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-10-02_Finance_Committee_10-02-23/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
