@@ -1915,6 +1915,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Arboretum_08-25-23": {
+      "identifier": "cochwy-Work_Session_-_Arboretum_08-25-23",
+      "date": "2023-08-26",
+      "title": "Work Session - Arboretum 08-25-23",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-08-26-um_08-25-23",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-08-26-um_08-25-23",
+      "index_path": "speaker-videos/2023-08-26_Work_Session_-_Arboretum_08-25-23/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-08-26_Work_Session_-_Arboretum_08-25-23/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
