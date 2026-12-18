@@ -2006,6 +2006,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Test": {
+      "identifier": "cochwy-Test",
+      "date": "2023-07-31",
+      "title": "Test",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-07-31-cochwy-Test",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-07-31-cochwy-Test",
+      "index_path": "speaker-videos/2023-07-31_Test/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-07-31_Test/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
