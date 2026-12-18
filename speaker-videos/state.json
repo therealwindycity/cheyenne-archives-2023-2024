@@ -1967,6 +1967,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Juvenile_Justice_Joint_Powers_Board_Updates": {
+      "identifier": "cochwy-Work_Session_-_Juvenile_Justice_Joint_Powers_Board_Updates",
+      "date": "2023-08-12",
+      "title": "Work Session - Juvenile Justice Joint Powers Board Updates",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-08-12-ard_Updates",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-08-12-ard_Updates",
+      "index_path": "speaker-videos/2023-08-12_Work_Session_-_Juvenile_Justice_Joint_Powers_Boar/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-08-12_Work_Session_-_Juvenile_Justice_Joint_Powers_Boar/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
