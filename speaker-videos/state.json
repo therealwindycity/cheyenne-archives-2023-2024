@@ -1902,6 +1902,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-City_Council_08-28-23": {
+      "identifier": "cochwy-City_Council_08-28-23",
+      "date": "2023-08-28",
+      "title": "City Council 08-28-23",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-08-28-il_08-28-23",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-08-28-il_08-28-23",
+      "index_path": "speaker-videos/2023-08-28_City_Council_08-28-23/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-08-28_City_Council_08-28-23/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
