@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-City_Council_06-12-23",
+  "title": "City Council 06-12-23",
+  "date": "2023-06-13",
+  "season": 12,
+  "repo": "therealwindycity/cheyenne-archives-2023-2024",
+  "release_tag": "speaker-videos-2023-06-13-il_06-12-23",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-06-13-il_06-12-23",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_06-12-23",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_06-12-23/City_Council_06-12-23.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Tim_Bradshaw",
+      "clips_count": 1,
+      "size_bytes": 447761684,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/download/speaker-videos-2023-06-13-il_06-12-23/Speaker_01_Tim_Bradshaw_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
