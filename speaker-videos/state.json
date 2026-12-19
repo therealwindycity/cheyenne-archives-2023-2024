@@ -2110,6 +2110,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Wise_Water_Action_Committee": {
+      "identifier": "cochwy-Work_Session_-_Wise_Water_Action_Committee",
+      "date": "2023-06-30",
+      "title": "Work Session - Wise Water Action Committee",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-06-30-n_Committee",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-06-30-n_Committee",
+      "index_path": "speaker-videos/2023-06-30_Work_Session_-_Wise_Water_Action_Committee/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-06-30_Work_Session_-_Wise_Water_Action_Committee/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
