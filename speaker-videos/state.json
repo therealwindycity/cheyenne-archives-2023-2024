@@ -2331,6 +2331,19 @@
       "speakers": 10,
       "clips": 68,
       "status": "published"
+    },
+    "cochwy-Budget_Work_Session_-_Mayor_Municipal_Court_City_Clerk_Treasurer": {
+      "identifier": "cochwy-Budget_Work_Session_-_Mayor_Municipal_Court_City_Clerk_Treasurer",
+      "date": "2023-05-08",
+      "title": "Budget Work Session - Mayor, Municipal Court, City Clerk & Treasurer",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-05-08-k_Treasurer",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-05-08-k_Treasurer",
+      "index_path": "speaker-videos/2023-05-08_Budget_Work_Session_-_Mayor_Municipal_Court_City_/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-05-08_Budget_Work_Session_-_Mayor_Municipal_Court_City_/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
