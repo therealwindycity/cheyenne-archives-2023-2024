@@ -2292,6 +2292,19 @@
       "speakers": 10,
       "clips": 52,
       "status": "published"
+    },
+    "cochwy-Work_Session_-_Budget_Engineering_Planning_Development_and_DDA": {
+      "identifier": "cochwy-Work_Session_-_Budget_Engineering_Planning_Development_and_DDA",
+      "date": "2023-05-11",
+      "title": "Work Session - Budget Engineering, Planning & Development and DDA",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-05-11-ent_and_DDA",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-05-11-ent_and_DDA",
+      "index_path": "speaker-videos/2023-05-11_Work_Session_-_Budget_Engineering_Planning_Develo/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-05-11_Work_Session_-_Budget_Engineering_Planning_Develo/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
