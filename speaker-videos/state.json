@@ -2370,6 +2370,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Budget_Work_Session_-_FY_2024_Overview": {
+      "identifier": "cochwy-Budget_Work_Session_-_FY_2024_Overview",
+      "date": "2023-05-02",
+      "title": "Budget Work Session - FY 2024 Overview",
+      "repo": "therealwindycity/cheyenne-archives-2023-2024",
+      "release_tag": "speaker-videos-2023-05-02-24_Overview",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/releases/tag/speaker-videos-2023-05-02-24_Overview",
+      "index_path": "speaker-videos/2023-05-02_Budget_Work_Session_-_FY_2024_Overview/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2023-05-02_Budget_Work_Session_-_FY_2024_Overview/episode.json",
+      "speakers": 8,
+      "clips": 23,
+      "status": "published"
     }
   }
 }
